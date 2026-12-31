@@ -1,0 +1,27 @@
+[
+    {
+        "name": "chrisjones",
+        "url": "https://github.com/christophsjones/crossword-wordlist",
+        "words": 173351
+    },
+    {
+        "name": "spreadthewordlist",
+        "url": "https://www.spreadthewordlist.com/wordlist",
+        "words": 304614
+    },
+    {
+        "name": "misc",
+        "url": "",
+        "words": 3
+    },
+    {
+        "name": "peterbroda",
+        "url": "https://peterbroda.me/crosswords/wordlist/",
+        "words": 526013
+    },
+    {
+        "name": "jkugelman",
+        "url": "https://github.com/jkugelman/crossword",
+        "words": 55692
+    }
+]
