@@ -29,6 +29,8 @@ poetry.lock
 quickstart/*
 !quickstart/matts_wordlist.txt
 !quickstart/sorted_words/
+!quickstart/all_words/
+!quickstart/sources.json
 
 /wordlist/lib/clues.py
 search_config.yml
