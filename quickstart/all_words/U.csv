@@ -1,5 +1,6 @@
 word,status,score,sources
 UAB,unrated,,spreadthewordlist
+UADA,rejected,,
 UADI,unrated,,spreadthewordlist
 UAE,approved,45,chrisjones;jkugelman;peterbroda;spreadthewordlist
 UAEHOUSMAN,unrated,,spreadthewordlist
@@ -224,6 +225,7 @@ UEBA,unrated,,peterbroda
 UEBER,unrated,,chrisjones;peterbroda;spreadthewordlist
 UEBERROTH,unrated,,chrisjones;peterbroda
 UECKER,rejected,,chrisjones;peterbroda;spreadthewordlist
+UED,rejected,,
 UEFA,rejected,,chrisjones;jkugelman;peterbroda;spreadthewordlist
 UEL,unrated,,peterbroda;spreadthewordlist
 UELE,rejected,,chrisjones;peterbroda;spreadthewordlist
@@ -232,11 +234,15 @@ UELI,unrated,,chrisjones;peterbroda
 UELSMANN,unrated,,chrisjones;peterbroda
 UEN,unrated,,spreadthewordlist
 UEND,unrated,,spreadthewordlist
+UES,rejected,,
 UESCALATOR,unrated,,spreadthewordlist
 UESTFEE,rejected,,spreadthewordlist
+UET,rejected,,
+UEV,rejected,,
 UEW,rejected,,peterbroda
 UEY,approved,33,chrisjones;jkugelman;peterbroda;spreadthewordlist
 UEYS,rejected,,chrisjones;jkugelman;peterbroda;spreadthewordlist
+UEZ,rejected,,
 UFA,unrated,,chrisjones;peterbroda
 UFAS,rejected,,chrisjones;peterbroda
 UFC,approved,30,chrisjones;jkugelman;peterbroda;spreadthewordlist
@@ -452,7 +458,7 @@ UIS,unrated,,chrisjones;peterbroda;spreadthewordlist
 UISFORUNDERTOW,unrated,22,peterbroda
 UISGE,unrated,,peterbroda
 UIST,unrated,,chrisjones;peterbroda;spreadthewordlist
-UIT,unrated,,peterbroda
+UIT,rejected,,peterbroda
 UITORLOSEIT,unrated,,spreadthewordlist
 UITOTO,unrated,,spreadthewordlist
 UIUC,rejected,,chrisjones
@@ -956,6 +962,7 @@ UMMACHINE,unrated,,spreadthewordlist
 UMMAH,unrated,,chrisjones;peterbroda
 UMMAS,unrated,,peterbroda
 UMMATAMEERENAU,unrated,,peterbroda
+UMMATHEOLOGICA,rejected,,
 UMMM,unrated,,spreadthewordlist
 UMMNOPE,unrated,,spreadthewordlist
 UMMOK,unrated,,spreadthewordlist
@@ -10229,6 +10236,7 @@ UTILS,unrated,34,chrisjones;peterbroda;spreadthewordlist
 UTINFRA,unrated,,peterbroda;spreadthewordlist
 UTIPAC,unrated,,spreadthewordlist
 UTIS,unrated,,peterbroda
+UTL,rejected,,
 UTLEY,rejected,,chrisjones;jkugelman;peterbroda;spreadthewordlist
 UTMOST,unrated,46,chrisjones;peterbroda;spreadthewordlist
 UTMOSTCARE,unrated,24,peterbroda

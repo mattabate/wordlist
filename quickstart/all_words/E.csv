@@ -1,4 +1,5 @@
 word,status,score,sources
+E.COLI,rejected,,
 EAA,unrated,,peterbroda
 EAAT,unrated,,spreadthewordlist
 EABSH,unrated,,spreadthewordlist
@@ -3550,9 +3551,11 @@ EDYTHEMARRENNER,unrated,,peterbroda
 EDZWICK,unrated,,chrisjones;peterbroda;spreadthewordlist
 EEAAO,approved,26,jkugelman;spreadthewordlist
 EEAARINEN,unrated,,spreadthewordlist
+EEAN,rejected,,
 EEAPORT,unrated,,spreadthewordlist
 EEARBUDS,unrated,,spreadthewordlist
 EEASYGO,unrated,24,spreadthewordlist
+EEB,rejected,,
 EEBOND,unrated,,peterbroda
 EEBONDS,unrated,,spreadthewordlist
 EEC,rejected,,chrisjones;jkugelman;peterbroda;spreadthewordlist
@@ -13622,7 +13625,7 @@ ERSTEIN,unrated,,peterbroda
 ERSTS,unrated,,peterbroda
 ERSTWHILE,unrated,,chrisjones;peterbroda;spreadthewordlist
 ERSURE,unrated,8,peterbroda
-ERT,unrated,,spreadthewordlist
+ERT,approved,25,spreadthewordlist
 ERTA,unrated,,peterbroda
 ERTE,rejected,,chrisjones;jkugelman;peterbroda;spreadthewordlist
 ERTEGUN,unrated,,chrisjones;jkugelman;peterbroda;spreadthewordlist
@@ -13632,7 +13635,7 @@ ERTL,unrated,,chrisjones;peterbroda
 ERTO,unrated,,spreadthewordlist
 ERTS,unrated,,chrisjones;peterbroda
 ERTZ,unrated,,peterbroda;spreadthewordlist
-ERU,unrated,,peterbroda
+ERU,rejected,,peterbroda
 ERUBESCENT,unrated,,peterbroda
 ERUCASATIVA,unrated,,peterbroda
 ERUCAVESICARIASATIVA,unrated,,peterbroda
@@ -14751,6 +14754,7 @@ ESTUDIO,unrated,25,peterbroda
 ESTUPIDO,approved,9,peterbroda
 ESTUS,unrated,8,peterbroda
 ESTY,unrated,,spreadthewordlist
+ESU,rejected,,
 ESUALCROTALACSE,unrated,,spreadthewordlist
 ESUF,unrated,,spreadthewordlist
 ESUNSECRETO,unrated,9,spreadthewordlist
